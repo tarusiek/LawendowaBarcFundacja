@@ -21,7 +21,7 @@ export default function ProjectsPage() {
           />
           <VisualPanel
             tone="honey"
-            label="Od ścieżek edukacyjnych po sezonowe spotkania: projekty fundacji mają być praktyczne i ciepłe."
+            label="Od inicjatyw edukacyjnych po sezonowe wydarzenia — działania fundacji mają łączyć praktyczność z serdeczną atmosferą."
             image="/gallery/tablice.jpg"
           />
         </div>

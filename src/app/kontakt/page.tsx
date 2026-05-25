@@ -23,6 +23,7 @@ export default function ContactPage() {
           <VisualPanel
             tone="lavender"
             label="Najlepsze spotkania zaczynają się od krótkiej rozmowy i dobrego terminu."
+            image="/gallery/daszek.jpg"
           />
         </div>
       </section>

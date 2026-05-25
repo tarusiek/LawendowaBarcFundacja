@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BrickDivider } from "@/components/brick-divider";
@@ -18,11 +18,12 @@ export default function SupportPage() {
           <SectionIntro
             eyebrow="Wspieraj nas"
             title="Twoje wsparcie pomaga rozwijać miejsce pełne życia."
-            lead="Dzięki darowiznom możemy prowadzić warsztaty, kupować rośliny miododajne, pielęgnować ogród i opiekować się pszczołami."
+            lead="Dzięki darowiznom możemy prowadzić warsztaty, kupować rośliny miododajne, pielęgnować ogród i opiekować się pszczołami."
           />
           <VisualPanel
             tone="honey"
-            label="Darowizna zamienia się tu w sadzonki, edukację, troskę o ule i kolejne spotkania z naturą."
+            label="Darowizna zamienia się tu w sadzonki, edukację, troskę o ule i kolejne spotkania z naturą."
+            image="/gallery/miod-02.jpg"
           />
         </div>
       </section>
@@ -43,7 +44,7 @@ export default function SupportPage() {
             <div className="mt-5 space-y-4 text-base leading-8 text-[#6a5040]">
               <p>
                 Przyjmujemy wsparcie rzeczowe, pomoc przy wydarzeniach oraz zaangażowanie
-                wolontariuszy w prace ogrodowe i edukacyjne.
+                wolontariuszy w prace ogrodowe i edukacyjne.
               </p>
               <p>
                 Najlepiej skontaktować się przed przekazaniem rzeczy lub planowaną wizytą,
@@ -65,7 +66,7 @@ export default function SupportPage() {
 
       <Callout
         title="Masz pytania o darowiznę lub wsparcie rzeczowe?"
-        text="Napisz lub zadzwoń — chętnie odpowiemy i dopasujemy formę wsparcia do Twoich możliwości."
+        text="Napisz lub zadzwoń — chętnie odpowiemy i dopasujemy formę wsparcia do Twoich możliwości."
         href="/kontakt"
         cta="Skontaktuj się"
       />

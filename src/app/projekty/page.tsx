@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Callout } from "@/components/callout";
 import { FeatureBand } from "@/components/feature-band";
 import { SectionIntro } from "@/components/section-intro";
@@ -16,12 +16,13 @@ export default function ProjectsPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:px-8 lg:py-24">
           <SectionIntro
             eyebrow="Projekty i inicjatywy"
-            title="Działania, które łączą ludzi i przyrodę."
-            lead="Realizujemy projekty wspierające bioróżnorodność, lokalną społeczność i edukację. Najlepiej działają te pomysły, przy których można wspólnie coś posadzić, zobaczyć i zostawić po sobie dobre miejsce."
+            title="Działania, które łączą ludzi i przyrodę."
+            lead="Realizujemy projekty wspierające bioróżnorodność, lokalną społeczność i edukację. Najlepiej działają te pomysły, przy których można wspólnie coś posadzić, zobaczyć i zostawić po sobie dobre miejsce."
           />
           <VisualPanel
             tone="honey"
             label="Od ścieżek edukacyjnych po sezonowe spotkania: projekty fundacji mają być praktyczne i ciepłe."
+            image="/gallery/tablice.jpg"
           />
         </div>
       </section>
@@ -36,7 +37,7 @@ export default function ProjectsPage() {
 
       <Callout
         title="Masz pomysł na wspólne działanie?"
-        text="Współpracujemy ze szkołami, organizacjami i osobami, którym bliska jest edukacja ekologiczna."
+        text="Współpracujemy ze szkołami, organizacjami i osobami, którym bliska jest edukacja ekologiczna."
         href="/kontakt"
         cta="Porozmawiajmy"
       />

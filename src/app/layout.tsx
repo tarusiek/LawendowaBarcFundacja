@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s | Lawendowa Barć pod Lasem",
   },
   description:
-    "Fundacja edukacyjno-ekologiczna w Chajczynach: pasieka, lawenda, ogród permakulturowy, warsztaty i działania dla natury.",
+    "Fundacja edukacyjno-ekologiczna w Chajczynach: pasieka, ogród permakulturowy, warsztaty i działania dla natury.",
 };
 
 export default function RootLayout({

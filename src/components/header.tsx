@@ -12,11 +12,13 @@ const leftLinks = [
   { href: "/pasieka", label: "Pasieka" },
   { href: "/ogrod", label: "Ogród" },
   { href: "/edukacja-i-warsztaty", label: "Warsztaty" },
+  { href: "/galeria", label: "Galeria" },
 ];
 
 const rightLinks = [
   { href: "/projekty", label: "Projekty" },
   { href: "/wolontariat", label: "Wolontariat" },
+  { href: "/statut-i-sprawozdania", label: "Statut i sprawozdania" },
   { href: "/kontakt", label: "Kontakt" },
 ];
 
@@ -80,7 +82,7 @@ export function Header() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
           {/* Left nav — desktop */}
           <nav
-            className="hidden items-center gap-0.5 lg:flex"
+            className="hidden items-center gap-0.5 xl:flex"
             aria-label="Nawigacja lewa"
           >
             {leftLinks.map((item) => (
@@ -93,7 +95,7 @@ export function Header() {
           {/* Center logo */}
           <Link
             href="/"
-            className="flex shrink-0 flex-col items-center gap-1.5 px-4 lg:px-6"
+            className="flex shrink-0 flex-col items-center gap-1.5 px-4 xl:px-6"
             aria-label="Strona główna Lawendowa Barć pod Lasem"
             onClick={() => setOpen(false)}
           >
@@ -107,14 +109,14 @@ export function Header() {
                 priority
               />
             </span>
-            <span className="hidden whitespace-nowrap font-display text-[11px] font-semibold text-[#2a1f0e] lg:block">
+            <span className="hidden whitespace-nowrap font-display text-[11px] font-semibold text-[#2a1f0e] xl:block">
               Lawendowa Barć pod Lasem
             </span>
           </Link>
 
           {/* Right nav — desktop */}
           <nav
-            className="hidden items-center gap-0.5 lg:flex"
+            className="hidden items-center gap-0.5 xl:flex"
             aria-label="Nawigacja prawa"
           >
             {rightLinks.map((item) => (
@@ -133,7 +135,7 @@ export function Header() {
           {/* Mobile hamburger */}
           <button
             type="button"
-            className="inline-flex items-center gap-2 rounded-md border border-[rgba(180,130,60,0.3)] bg-white px-3 py-2 text-sm font-medium text-[#2a1f0e] shadow-sm lg:hidden"
+            className="inline-flex items-center gap-2 rounded-md border border-[rgba(180,130,60,0.3)] bg-white px-3 py-2 text-sm font-medium text-[#2a1f0e] shadow-sm xl:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((v) => !v)}
@@ -161,7 +163,7 @@ export function Header() {
       {open && (
         <nav
           id="mobile-menu"
-          className="border-t border-[rgba(180,130,60,0.15)] bg-[#faf6ef] px-4 py-3 shadow-lg lg:hidden"
+          className="border-t border-[rgba(180,130,60,0.15)] bg-[#faf6ef] px-4 py-3 shadow-lg xl:hidden"
           aria-label="Nawigacja mobilna"
         >
           <div className="mx-auto grid max-w-7xl gap-1">

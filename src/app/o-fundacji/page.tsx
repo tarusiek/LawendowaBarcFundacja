@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { BrickDivider } from "@/components/brick-divider";
 import { DocumentCard } from "@/components/document-card";
 import { FeatureBand } from "@/components/feature-band";
@@ -16,12 +16,13 @@ export default function AboutPage() {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:items-center lg:px-8 lg:py-24">
           <SectionIntro
             eyebrow="O fundacji"
-            title="Z miłości do pszczół, lawendy i życia blisko natury."
-            lead="Fundacja działa lokalnie w powiecie bełchatowskim, ale jej tematy są uniwersalne: edukacja ekologiczna, ochrona środowiska, rośliny miododajne i zdrowy styl życia."
+            title="Z miłości do pszczół, przyrody i życia blisko natury."
+            lead="Fundacja działa lokalnie w powiecie bełchatowskim, ale jej tematy są uniwersalne: edukacja ekologiczna, ochrona środowiska, rośliny miododajne i zdrowy styl życia."
           />
           <VisualPanel
             tone="earth"
-            label="Chajczyny to spokojna baza działań fundacji, pasieki i lawendowego ogrodu."
+            label="Chajczyny to spokojna baza działań fundacji, pasieki i zielonego ogrodu."
+            image="/gallery/chalupa.jpg"
           />
         </div>
       </section>
@@ -42,7 +43,7 @@ export default function AboutPage() {
             <div className="mt-5 space-y-4 text-base leading-8 text-[#6a5040]">
               <p>
                 Sylwia i Mieczysław Łabędzcy od lat rozwijają miejsce, w którym
-                pszczoły, zioła i lawenda są częścią codziennej pracy.
+                pszczoły, zioła i ogród są częścią codziennej pracy.
               </p>
               <p>
                 W czerwcu 2019 roku zarejestrowali fundację, aby jeszcze szerzej

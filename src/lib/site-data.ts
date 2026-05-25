@@ -1,4 +1,4 @@
-import {
+﻿import {
   BookOpen,
   CalendarHeart,
   FileText,
@@ -19,7 +19,7 @@ export const foundation = {
   shortName: "Lawendowa Barć pod Lasem",
   fullName:
     "Fundacja Edukacyjnego Centrum Ekologicznego „Lawendowa Barć pod Lasem”",
-  tagline: "Miód, lawenda i serce do przyrody",
+  tagline: "Miód, ogród i serce do przyrody",
   address: "Chajczyny 39, 97-425 Zelów",
   region: "Chajczyny, powiat bełchatowski",
   email: "lawendowabarcpodlasem@gmail.com",
@@ -42,11 +42,13 @@ export const navigation = [
   { href: "/projekty", label: "Projekty" },
   { href: "/wolontariat", label: "Wolontariat" },
   { href: "/wspieraj", label: "Wspieraj" },
+  { href: "/galeria", label: "Galeria" },
   { href: "/kontakt", label: "Kontakt" },
 ];
 
 export const footerLinks = [
-  { href: "/o-fundacji", label: "Dokumenty" },
+  { href: "/statut-i-sprawozdania", label: "Dokumenty" },
+  { href: "/polityka-prywatnosci", label: "Polityka prywatności" },
   { href: "/wspieraj", label: "Darowizny" },
   { href: "/kontakt", label: "Umów wizytę" },
 ];
@@ -57,50 +59,59 @@ export const highlights = [
     href: "/pasieka",
     icon: Home,
     color: "honey" as const,
-    text: "Poznaj życie ula, pracę pszczelarza i naturalne produkty pszczele.",
+    text: "Poznaj życie ula, pracę pszczelarza i naturalne produkty pszczele.",
   },
   {
     title: "Ogród",
     href: "/ogrod",
     icon: Flower2,
     color: "lavender" as const,
-    text: "Zobacz miejsce, w którym lawenda, zioła i rośliny miododajne tworzą żywy ekosystem.",
+    text: "Zobacz miejsce, w którym zioła, kwiaty i rośliny miododajne tworzą żywy ekosystem.",
   },
   {
     title: "Edukacja",
     href: "/edukacja-i-warsztaty",
     icon: BookOpen,
     color: "leaf" as const,
-    text: "Warsztaty terenowe dla szkół, rodzin, seniorów i grup zorganizowanych.",
+    text: "Warsztaty terenowe dla szkół, rodzin, seniorów i grup zorganizowanych.",
   },
 ];
 
 export const homeStats = [
   { value: "2019", label: "rok rejestracji fundacji" },
-  { value: "15+", label: "lat doświadczenia z pasieką i lawendą" },
-  { value: "1000+", label: "krzaków lawendy na miejscu" },
+  { value: "15+", label: "lat pracy z pasieką i ogrodem" },
+  { value: "100+", label: "gatunków roślin w ogrodzie" },
 ];
 
 export const documents = [
   {
     title: "Statut fundacji",
-    description: "Miejsce na skan lub plik PDF z aktualnym statutem.",
+    description: "Aktualny statut Fundacji Edukacyjnego Centrum Ekologicznego „Lawendowa Barć pod Lasem”.",
     icon: FileText,
+    href: "/documents/statut-fundacji.pdf",
+    action: "Otwórz PDF",
   },
   {
-    title: "Sprawozdania",
-    description: "Miejsce na roczne sprawozdania i materiały formalne.",
+    title: "Sprawozdanie MRiR",
+    description: "Sprawozdanie dla Ministerstwa Rolnictwa i Rozwoju Wsi z sierpnia 2025 roku.",
     icon: Landmark,
+    href: "/documents/sprawozdanie-mrir-sierpien-2025.pdf",
+    action: "Otwórz PDF",
   },
   {
-    title: "Standardy ochrony nieletnich",
-    description: "Miejsce na dokument wymagany przy działaniach edukacyjnych.",
+    title: "Standardy ochrony dzieci",
+    description: "Dokument dotyczący zasad ochrony dzieci podczas działań edukacyjnych i warsztatowych.",
     icon: Users,
+    href: "/documents/standardy-ochrony-dzieci-lbpl.docx",
+    action: "Pobierz DOCX",
+    download: true,
   },
   {
     title: "Polityka prywatności",
-    description: "Miejsce na dokument informacyjny dla odwiedzających stronę.",
+    description: "Informacja o przetwarzaniu danych osobowych przez fundację oraz plikach cookies.",
     icon: FileText,
+    href: "/polityka-prywatnosci",
+    action: "Czytaj online",
   },
 ];
 
@@ -135,34 +146,34 @@ export const pageCards = {
   mission: [
     {
       title: "Chronimy małe ekosystemy",
-      text: "Promujemy rośliny miododajne, naturalną uprawę i troskę o zapylacze.",
+      text: "Promujemy rośliny miododajne, naturalną uprawę i troskę o zapylacze.",
       icon: Leaf,
     },
     {
       title: "Uczymy przez działanie",
-      text: "Pokazujemy, jak powstaje miód, jak rośnie lawenda i jak stworzyć ogród przyjazny naturze.",
+      text: "Pokazujemy, jak powstaje miód, jak działa ogród i jak stworzyć przestrzeń przyjazną naturze.",
       icon: BookOpen,
     },
     {
       title: "Łączymy ludzi",
-      text: "Zapraszamy szkoły, rodziny, lokalną społeczność i wolontariuszy do wspólnej pracy.",
+      text: "Zapraszamy szkoły, rodziny, lokalną społeczność i wolontariuszy do wspólnej pracy.",
       icon: HeartHandshake,
     },
   ],
   projects: [
     {
       title: "Ścieżka edukacyjna",
-      text: "Zajęcia o znaczeniu pszczół w przyrodzie i codziennych wyborach przyjaznych środowisku.",
+      text: "Zajęcia o znaczeniu pszczół w przyrodzie i codziennych wyborach przyjaznych środowisku.",
       icon: Sprout,
     },
     {
-      title: "Lawendowe spotkania",
-      text: "Sezonowe warsztaty o właściwościach lawendy, zapachu, destylacji i rękodziele.",
+      title: "Warsztaty plenerowe",
+      text: "Sezonowe spotkania z roślinami, ziołami, zapachem i naturalnym rękodzielnictwem.",
       icon: CalendarHeart,
     },
     {
       title: "Ogród dla zapylaczy",
-      text: "Sadzenie roślin miododajnych i tworzenie rabat, które karmią pszczoły przez cały sezon.",
+      text: "Sadzenie roślin miododajnych i tworzenie rabat, które karmią pszczoły przez cały sezon.",
       icon: Flower2,
     },
   ],
@@ -174,7 +185,7 @@ export const pageCards = {
     },
     {
       title: "Wsparcie wydarzeń",
-      text: "Pomoc przy grupach, spotkaniach plenerowych i edukacyjnych działaniach fundacji.",
+      text: "Pomoc przy grupach, spotkaniach plenerowych i edukacyjnych działaniach fundacji.",
       icon: Users,
     },
     {

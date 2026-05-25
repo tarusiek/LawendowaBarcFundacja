@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { Callout } from "@/components/callout";
 import { FeatureBand } from "@/components/feature-band";
 import { SectionIntro } from "@/components/section-intro";
@@ -17,11 +17,12 @@ export default function VolunteerPage() {
           <SectionIntro
             eyebrow="Wolontariat"
             title="Każda para rąk jest tu mile widziana."
-            lead="Jeśli chcesz pomagać pszczołom, dbać o ogród i uczyć się ekologii w praktyce, możesz dołączyć do działań fundacji."
+            lead="Jeśli chcesz pomagać pszczołom, dbać o ogród i uczyć się ekologii w praktyce, możesz dołączyć do działań fundacji."
           />
           <VisualPanel
             tone="leaf"
             label="Wolontariat to wspólna praca, rozmowy i satysfakcja z miejsca, które rośnie dzięki ludziom."
+            image="/gallery/eryk-03.jpg"
           />
         </div>
       </section>
@@ -36,7 +37,7 @@ export default function VolunteerPage() {
 
       <Callout
         title="Chcesz dołączyć do wolontariatu?"
-        text="Napisz lub zadzwoń. Opowiemy, co aktualnie dzieje się w ogrodzie, przy warsztatach i wokół pasieki."
+        text="Napisz lub zadzwoń. Opowiemy, co aktualnie dzieje się w ogrodzie, przy warsztatach i wokół pasieki."
         href="/kontakt"
         cta="Skontaktuj się"
       />

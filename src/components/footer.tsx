@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { foundation } from "@/lib/site-data";
+﻿import Link from "next/link";
+import { footerLinks, foundation } from "@/lib/site-data";
 
 export function Footer() {
   return (
@@ -19,8 +19,8 @@ export function Footer() {
             Lawendowa Barć pod Lasem
           </p>
           <p className="mt-4 max-w-md text-sm leading-7 text-[rgba(200,184,152,0.7)]">
-            Fundacja edukacyjno-ekologiczna w Chajczynach. Pasieka, lawenda,
-            ogród permakulturowy i warsztaty dla dzieci, dorosłych i całej okolicy.
+            Fundacja edukacyjno-ekologiczna w Chajczynach. Pasieka, ogród
+            permakulturowy i warsztaty dla dzieci, dorosłych i całej okolicy.
           </p>
           <p className="mt-5 text-xs leading-6 text-[rgba(200,184,152,0.38)]">
             KRS {foundation.krs} · NIP {foundation.nip} · REGON {foundation.regon}
@@ -79,11 +79,10 @@ export function Footer() {
             {[
               { href: "/o-fundacji", label: "O fundacji" },
               { href: "/pasieka", label: "Pasieka" },
-              { href: "/ogrod", label: "Ogród i lawenda" },
+              { href: "/ogrod", label: "Ogród" },
               { href: "/edukacja-i-warsztaty", label: "Warsztaty" },
               { href: "/wolontariat", label: "Wolontariat" },
-              { href: "/wspieraj", label: "Wesprzyj nas" },
-              { href: "/kontakt", label: "Kontakt" },
+              ...footerLinks,
             ].map((link) => (
               <Link
                 key={link.href}

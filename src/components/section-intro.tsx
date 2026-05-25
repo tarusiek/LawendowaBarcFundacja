@@ -14,10 +14,10 @@ export function SectionIntro({
   dark = false,
 }: SectionIntroProps) {
   return (
-    <div className={align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
+    <div className={align === "center" ? "mx-auto max-w-3xl min-w-0 text-center" : "max-w-3xl min-w-0"}>
       {eyebrow ? (
         <p
-          className={`flex items-center gap-2.5 text-[10.5px] font-bold uppercase tracking-[0.16em] ${
+          className={`flex min-w-0 items-center gap-2.5 text-[10.5px] font-bold uppercase tracking-[0.12em] sm:tracking-[0.16em] ${
             dark ? "text-[#f0c060]" : "text-[#c4880a]"
           } ${align === "center" ? "justify-center" : ""}`}
         >
@@ -26,11 +26,11 @@ export function SectionIntro({
               dark ? "bg-[rgba(240,192,96,0.5)]" : "bg-[rgba(196,136,10,0.4)]"
             }`}
           />
-          {eyebrow}
+          <span className="min-w-0 [overflow-wrap:anywhere]">{eyebrow}</span>
         </p>
       ) : null}
       <h1
-        className={`mt-4 text-balance text-4xl font-semibold leading-[1.08] sm:text-5xl lg:text-6xl ${
+        className={`mt-4 text-balance text-3xl font-semibold leading-[1.08] [overflow-wrap:anywhere] sm:text-5xl lg:text-6xl ${
           dark ? "text-[#f5ead0]" : "text-[#1e1408]"
         }`}
       >
@@ -38,7 +38,7 @@ export function SectionIntro({
       </h1>
       {lead ? (
         <p
-          className={`mt-5 text-pretty text-lg leading-8 ${
+          className={`mt-5 text-pretty text-base leading-7 [overflow-wrap:anywhere] sm:text-lg sm:leading-8 ${
             dark ? "text-[rgba(245,234,208,0.72)]" : "text-[#6a5040]"
           }`}
         >

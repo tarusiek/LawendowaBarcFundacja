@@ -1,6 +1,9 @@
+import Image from "next/image";
+
 type VisualPanelProps = {
   tone?: "honey" | "lavender" | "leaf" | "earth";
   label: string;
+  image?: string;
 };
 
 const toneGradients = {
@@ -100,18 +103,28 @@ const toneDecors: Record<string, React.ReactNode> = {
   earth: null,
 };
 
-export function VisualPanel({ tone = "leaf", label }: VisualPanelProps) {
+export function VisualPanel({ tone = "leaf", label, image }: VisualPanelProps) {
   return (
-    <div className="relative min-h-[340px] overflow-hidden rounded-2xl shadow-[0_32px_80px_rgba(20,10,0,0.22)]">
-      <div
-        className="absolute inset-0"
-        style={{ background: toneGradients[tone] }}
-      />
+    <div className="relative min-h-[320px] min-w-0 overflow-hidden rounded-2xl shadow-[0_32px_80px_rgba(20,10,0,0.22)] sm:min-h-[340px]">
+      {image ? (
+        <Image
+          src={image}
+          alt=""
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className="object-cover"
+        />
+      ) : (
+        <div
+          className="absolute inset-0"
+          style={{ background: toneGradients[tone] }}
+        />
+      )}
       <HoneycombOverlay />
-      {toneDecors[tone]}
-      <ForestSilhouette />
-      <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[rgba(10,6,0,0.72)] to-transparent" />
-      <p className="absolute bottom-5 left-6 right-6 max-w-sm font-display text-sm font-medium italic leading-6 text-[rgba(255,242,200,0.92)] drop-shadow-sm">
+      {!image && toneDecors[tone]}
+      {!image && <ForestSilhouette />}
+      <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[rgba(10,6,0,0.78)] to-transparent" />
+      <p className="absolute bottom-5 left-4 right-4 max-w-[calc(100%-2rem)] font-display text-sm font-medium italic leading-6 text-[rgba(255,242,200,0.92)] drop-shadow-sm [overflow-wrap:anywhere] sm:left-6 sm:right-6 sm:max-w-sm">
         {label}
       </p>
     </div>

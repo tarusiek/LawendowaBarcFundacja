@@ -130,8 +130,6 @@ const chwile: Photo[] = [
   { src: "/gallery/tablice.jpg",    alt: "Tablice edukacyjne przy ścieżce" },
   { src: "/gallery/sklep.jpg",      alt: "Stoisko z produktami fundacji" },
   { src: "/gallery/kortez.jpg",     alt: "Wydarzenie kulturalne przy fundacji" },
-  { src: "/gallery/kozielowie.jpg", alt: "Goście fundacji" },
-  { src: "/gallery/ela.jpg",        alt: "Spotkanie przy fundacji" },
   { src: "/gallery/eryk-01.jpg",    alt: "Chwile z życia fundacji" },
   { src: "/gallery/eryk-02.jpg",    alt: "Przy pasiece" },
   { src: "/gallery/eryk-03.jpg",    alt: "Praca w ogrodzie" },

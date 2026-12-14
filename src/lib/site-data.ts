@@ -93,10 +93,19 @@ export const documents = [
   },
   {
     title: "Sprawozdanie MRiR",
-    description: "Sprawozdanie dla Ministerstwa Rolnictwa i Rozwoju Wsi z sierpnia 2025 roku.",
+    description:
+      "Sprawozdania dla Ministerstwa Rolnictwa i Rozwoju Wsi — aktualne za 2025 rok (lipiec 2026) oraz poprzednie z sierpnia 2025 roku.",
     icon: Landmark,
-    href: "/documents/sprawozdanie-mrir-sierpien-2025.pdf",
-    action: "Otwórz PDF",
+    actions: [
+      {
+        label: "Otwórz PDF (za 2025 r.)",
+        href: "/documents/sprawozdanie-mrir-lipiec-2026.pdf",
+      },
+      {
+        label: "Poprzednie (sierpień 2025)",
+        href: "/documents/sprawozdanie-mrir-sierpien-2025.pdf",
+      },
+    ],
   },
   {
     title: "Standardy ochrony dzieci",
